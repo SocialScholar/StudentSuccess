@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SocialScholar | Student Signup</title>
+<style>
+body { margin:0; font-family:Arial,sans-serif; background-color:#fffaf0; color:#333; }
+header { background-color:#a7c7e7; text-align:center; padding:40px 20px; }
+header h1 { font-size:40px; margin-bottom:10px; }
+nav { background-color:#ffd1dc; text-align:center; padding:15px 0; }
+nav a { margin:0 15px; text-decoration:none; color:#333; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+.section { max-width:700px; margin:50px auto; padding:20px; }
+form { display:flex; flex-direction:column; gap:15px; background-color:#fff5e1; padding:20px; border-radius:10px; box-shadow:0 3px 8px rgba(0,0,0,0.1); }
+input, textarea, select { padding:10px; font-size:16px; border-radius:5px; border:1px solid #ccc; width:100%; }
+button { padding:15px 25px; font-size:18px; background-color:#a7c7e7; border:none; border-radius:5px; cursor:pointer; }
+button:hover { background-color:#7baedc; }
+footer { background-color:#ffd1dc; color:#333; text-align:center; padding:20px; margin-top:50px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Student Signup for Free Tutoring</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="mission.html">Our Mission</a>
+<a href="programs.html">Programs</a>
+<a href="volunteer.html">Volunteer</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section class="section">
+<form action="mailto:samanthakelly987@yahoo.com" method="post" enctype="text/plain">
+<label for="studentname">Student Name:</label>
+<input type="text" id="studentname" name="Student Name" required>
+
+<label for="guardianname">Guardian Name:</label>
+<input type="text" id="guardianname" name="Guardian Name" required>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="Email" required>
+
+<label for="phone">Phone Number:</label>
+<input type="tel" id="phone" name="Phone">
+
+<label for="grade">Grade:</label>
+<input type="text" id="grade" name="Grade">
+
+<label for="subjects">Subjects needing help:</label>
+<input type="text" id="subjects" name="Subjects">
+
+<label for="availability">Preferred Tutoring Times:</label>
+<textarea id="availability" name="Availability" rows="3"></textarea>
+
+<button type="submit">Submit Student Form</button>
+</form>
+</section>
+
+<footer>
+<p>Samantha Kelly | Email: samanthakelly987@yahoo.com | Austin, TX 78748 United States</p>
+</footer>
+
+</body>
+</html>
